@@ -6,12 +6,12 @@
     <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="11.0.0" />
     <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.0" />
     <PackageVersion Include="Microsoft.SourceLink.GitHub" Version="11.0.100" />
-    <PackageVersion Include="Novolis.Math.Arrays" Version="2026.1.*" />
-    <PackageVersion Include="Novolis.Math.Geometry" Version="2026.1.*" />
-    <PackageVersion Include="Novolis.Analyzers.StackBoundaries" Version="2026.1.*" />
-    <PackageVersion Include="Novolis.Math.Topology" Version="2026.1.*" />
-    <PackageVersion Include="Novolis.Raylib.Bindings" Version="2026.1.*" />
-    <PackageVersion Include="Novolis.Raylib.Runtime" Version="2026.1.*" />
+    <PackageVersion Include="Novolis.Math.Arrays" Version="2027.0.*" />
+    <PackageVersion Include="Novolis.Math.Geometry" Version="2027.0.*" />
+    <PackageVersion Include="Novolis.Analyzers.StackBoundaries" Version="2027.0.*" />
+    <PackageVersion Include="Novolis.Math.Topology" Version="2027.0.*" />
+    <PackageVersion Include="Novolis.Raylib.Bindings" Version="2027.0.*" />
+    <PackageVersion Include="Novolis.Raylib.Runtime" Version="2027.0.*" />
     <PackageVersion Include="StbImageSharp" Version="2.30.16" />
     <PackageVersion Include="StbImageWriteSharp" Version="1.16.7" />
     <PackageVersion Include="TUnit" Version="1.75.0" />
