@@ -14,7 +14,7 @@ Host-neutral presentation contracts between ray tracing backends and window host
 dotnet add package Novolis.Rendering.Presentation.Abstractions
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`), `Novolis.Math.Geometry`.
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`), `Novolis.Math.Geometry`.
 
 ## Quick start — CPU blit path
 

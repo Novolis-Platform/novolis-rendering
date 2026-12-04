@@ -14,7 +14,7 @@ CPU path tracing backend with progressive accumulation and optional deterministi
 dotnet add package Novolis.Rendering.Backends.Cpu
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`), `Novolis.Rendering.Runtime`.
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`), `Novolis.Rendering.Runtime`.
 
 ## Quick start
 

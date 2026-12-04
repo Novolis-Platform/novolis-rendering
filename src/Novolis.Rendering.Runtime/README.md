@@ -14,7 +14,7 @@ Flat runtime scene data and the `IRayTracingBackend` contract shared by CPU, ILG
 dotnet add package Novolis.Rendering.Runtime
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`), `Novolis.Rendering.Presentation.Abstractions`.
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`), `Novolis.Rendering.Presentation.Abstractions`.
 
 ## Quick start
 

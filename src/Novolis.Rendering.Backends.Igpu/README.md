@@ -14,7 +14,7 @@ ILGPU compute path tracing with automatic CPU fallback when no suitable GPU is p
 dotnet add package Novolis.Rendering.Backends.Igpu
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`), CUDA/OpenCL-capable GPU optional. Configure device via `NOVOLIS_ILGPU_DEVICE` (see demo title formatting in `PathTraceStatusTitle`).
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`), CUDA/OpenCL-capable GPU optional. Configure device via `NOVOLIS_ILGPU_DEVICE` (see demo title formatting in `PathTraceStatusTitle`).
 
 ## Quick start
 

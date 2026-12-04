@@ -14,7 +14,7 @@ Legacy bootstrap types and a host-neutral CPU RGBA framebuffer. New code should 
 dotnet add package Novolis.Rendering.Abstractions
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`), `Novolis.Math.Geometry`.
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`), `Novolis.Math.Geometry`.
 
 ## Quick start
 

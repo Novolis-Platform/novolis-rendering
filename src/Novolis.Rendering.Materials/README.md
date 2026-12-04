@@ -14,7 +14,7 @@ Authoring materials for ray tracing: standard PBR, glass, skin, and emissive mod
 dotnet add package Novolis.Rendering.Materials
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`), `Novolis.Rendering.Runtime`.
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`), `Novolis.Rendering.Runtime`.
 
 ## Quick start — presets
 

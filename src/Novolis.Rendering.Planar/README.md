@@ -14,7 +14,7 @@ Host-neutral 2D scene model for orthographic platformers (Mario-style): backgrou
 dotnet add package Novolis.Rendering.Planar
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`).
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`).
 
 ## Quick start
 

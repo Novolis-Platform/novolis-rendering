@@ -14,7 +14,7 @@ Golden framebuffer hashing helpers for headless render tests — SHA-256 digests
 dotnet add package Novolis.Rendering.Testing
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`), `Novolis.Rendering.Presentation.Abstractions`.
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`), `Novolis.Rendering.Presentation.Abstractions`.
 
 ## Quick start — pixel span
 

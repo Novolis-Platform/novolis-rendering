@@ -14,7 +14,7 @@ Meta-package composing the core ray tracing stack: abstractions, scene, material
 dotnet add package Novolis.Rendering
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`).
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`).
 
 Includes: `Novolis.Rendering.Abstractions`, `.Scene`, `.Materials`, `.Compile`, `.FrameGraph`, `.Runtime`, `.Backends.Cpu`, `.DependencyInjection`, `.Presentation.Abstractions`.
 

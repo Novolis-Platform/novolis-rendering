@@ -14,7 +14,7 @@ Microsoft.Extensions.DependencyInjection registration for scene compilation and 
 dotnet add package Novolis.Rendering.DependencyInjection
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`), `Microsoft.Extensions.DependencyInjection`.
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`), `Microsoft.Extensions.DependencyInjection`.
 
 ## Quick start — explicit backend
 

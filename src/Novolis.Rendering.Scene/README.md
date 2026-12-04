@@ -14,7 +14,7 @@ Authoring scene graph for ray tracing: mesh instances with transforms, lights, a
 dotnet add package Novolis.Rendering.Scene
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`), `Novolis.Rendering.Materials`.
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`), `Novolis.Rendering.Materials`.
 
 ## Quick start
 

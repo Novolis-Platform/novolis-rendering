@@ -16,7 +16,7 @@ The package is host-neutral. It has no UI toolkit, native graphics API, simulati
 dotnet add package Novolis.Rendering.FrameGraph
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`).
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`).
 
 ## Quick start
 

@@ -14,7 +14,7 @@ Raylib texture presenter that uploads CPU RGBA frames from ray tracing backends 
 dotnet add package Novolis.Rendering.Presentation.Raylib
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`), `Novolis.Raylib.Runtime`, `Novolis.Rendering.Presentation.Abstractions`.
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`), `Novolis.Raylib.Runtime`, `Novolis.Rendering.Presentation.Abstractions`.
 
 ## Quick start
 

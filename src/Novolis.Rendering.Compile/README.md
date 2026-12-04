@@ -14,7 +14,7 @@ Compiles authoring `Scene` graphs into flat `CompiledScene` structures: world-sp
 dotnet add package Novolis.Rendering.Compile
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`), `Novolis.Rendering.Scene`, `Novolis.Rendering.Materials`, `Novolis.Rendering.Runtime`.
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`), `Novolis.Rendering.Scene`, `Novolis.Rendering.Materials`, `Novolis.Rendering.Runtime`.
 
 ## Quick start
 

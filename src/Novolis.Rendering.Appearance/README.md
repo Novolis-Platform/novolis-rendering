@@ -16,7 +16,7 @@ Domains stay separate: **surface**, **volume**, **light**, **effect**, **post**.
 dotnet add package Novolis.Rendering.Appearance
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`), `Novolis.Math.Geometry`.
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`), `Novolis.Math.Geometry`.
 
 ## Quick start
 

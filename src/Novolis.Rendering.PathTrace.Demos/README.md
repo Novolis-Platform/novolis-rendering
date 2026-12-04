@@ -14,7 +14,7 @@ Shared path-tracing demo infrastructure: prebuilt showcase scenes, backend selec
 dotnet add package Novolis.Rendering.PathTrace.Demos
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`). Pulls CPU, ILGPU, and Vulkan backend packages for `PathTraceBackendFactory`.
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`). Pulls CPU, ILGPU, and Vulkan backend packages for `PathTraceBackendFactory`.
 
 ## Quick start — interactive session
 
