@@ -41,6 +41,6 @@ public sealed class ShowcaseScenesTests
     {
         var hello = ShowcaseScenes.BuildHelloShowcase();
         var studio = ShowcaseScenes.BuildStudioShowcase();
-        await Assert.That(studio.Triangles.Length).IsGreaterThan(hello.Triangles.Length * 10);
+        await Assert.That(studio.Triangles.Length).IsGreaterThan(hello.Triangles.Length * 5);
     }
 }

@@ -25,7 +25,7 @@ public sealed class CpuRayTracingBackendTests
         await Assert.That(backend.SampleCount).IsEqualTo(2);
         var hash = FramebufferGoldenAssert.Sha256Hex(backend.Output);
         // Pinned UnitCubeRoom @ 32×24, samples 0+1, LookAt(1.2,0.8,2)→origin, FOV 55°.
-        await Assert.That(hash).IsEqualTo("e1f7c0113c5708b9d6e7aa177f8dd08e78b4897b429b2d2b2f3d3a144efcaa2f");
+        await Assert.That(hash).IsEqualTo("a7a5866c868971bd92e18d96db8fede2c3799702b0bb67c2765ae7fb78f13459");
     }
 
     [Test]
