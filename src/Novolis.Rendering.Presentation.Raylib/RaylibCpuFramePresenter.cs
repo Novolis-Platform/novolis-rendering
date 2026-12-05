@@ -18,7 +18,7 @@ public sealed class RaylibCpuFramePresenter : IFramePresenter, IDisposable
     {
         EnsureTexture(width, height);
         CopyToBuffer(pixels);
-        Textures.UpdateRgba(_texture, _uploadBuffer!);
+        TexturesRgbaLoader.UpdateRgba(_texture, _uploadBuffer!);
         Textures.Draw(_texture, 0, 0, Color.White);
     }
 
@@ -46,7 +46,7 @@ public sealed class RaylibCpuFramePresenter : IFramePresenter, IDisposable
         _width = width;
         _height = height;
         _uploadBuffer = new byte[width * height * 4];
-        _texture = Textures.LoadFromRgba(_uploadBuffer, width, height);
+        _texture = TexturesRgbaLoader.LoadFromRgba(_uploadBuffer, width, height);
     }
 
     private void CopyToBuffer(ReadOnlySpan<Rgba32> pixels)
